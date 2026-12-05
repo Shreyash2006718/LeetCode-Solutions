@@ -88,6 +88,7 @@
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3959-check-good-integer](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Hash Table
 |  |
 | ------- |
@@ -341,6 +342,7 @@
 | [0258-add-digits](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [2717-semi-ordered-permutation](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/2717-semi-ordered-permutation) |
+| [3959-check-good-integer](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Trie
 |  |
 | ------- |
