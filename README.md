@@ -42,6 +42,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3978-unique-middle-element](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3978-unique-middle-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -138,6 +139,7 @@
 | [0383-ransom-note](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3978-unique-middle-element](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3978-unique-middle-element) |
 ## Tree
 |  |
 | ------- |
