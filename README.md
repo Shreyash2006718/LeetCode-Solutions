@@ -42,6 +42,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3978-unique-middle-element](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3978-unique-middle-element) |
 ## Binary Search
 |  |
@@ -213,6 +214,7 @@
 | [0541-reverse-string-ii](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## String
 |  |
 | ------- |
