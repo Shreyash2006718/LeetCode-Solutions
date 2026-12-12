@@ -250,6 +250,7 @@
 | [0709-to-lower-case](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3931-check-adjacent-digit-differences](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3931-check-adjacent-digit-differences) |
 ## Number Theory
 |  |
 | ------- |
