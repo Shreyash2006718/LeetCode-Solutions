@@ -249,6 +249,7 @@
 | [0567-permutation-in-string](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3931-check-adjacent-digit-differences](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3931-check-adjacent-digit-differences) |
 ## Number Theory
