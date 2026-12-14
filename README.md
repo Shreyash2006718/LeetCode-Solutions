@@ -230,6 +230,7 @@
 | [0541-reverse-string-ii](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## String
@@ -254,6 +255,7 @@
 | [1071-greatest-common-divisor-of-strings](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/Shreyash2006718/LeetCode-Solutions/tree/master/3931-check-adjacent-digit-differences) |
 ## Number Theory
 |  |
