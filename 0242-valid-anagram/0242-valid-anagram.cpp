@@ -1,22 +1,19 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        int m = s.size();
+        int m =s.size();
         int n = t.size();
         if(m!=n) return false;
-        
-        unordered_map<char,int> frequency;
+        unordered_map<char, int> mp;
         for(char c:s){
-            frequency[c]++;
+            mp[c]++;
         }
         for(char c:t){
-            frequency[c]--;
+            mp[c]--;
         }
-
-        for(auto it: frequency){
+        for(auto it: mp){
             if(it.second!=0) return false;
         }
-
         return true;
     }
 };
